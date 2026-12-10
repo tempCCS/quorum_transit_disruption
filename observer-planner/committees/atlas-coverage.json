@@ -1,0 +1,9 @@
+{
+  "queried_utc": "2026-12-10T19:39:15.181018+00:00",
+  "observation_day_utc": "2026-12-09",
+  "unique_destinations": 122,
+  "destinations_with_any_definition": 20,
+  "definitions": 20,
+  "destinations_with_overlap": 0,
+  "latest_stop_utc": "2026-11-13T10:39:59+00:00"
+}

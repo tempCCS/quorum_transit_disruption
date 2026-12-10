@@ -1,0 +1,27 @@
+{
+  "roles": {
+    "hosting": {
+      "voters": 89,
+      "weight": 7710,
+      "ases": 21
+    },
+    "other_classified": {
+      "voters": 32,
+      "weight": 2283,
+      "ases": 19
+    },
+    "unresolved": {
+      "voters": 1,
+      "weight": 7
+    }
+  },
+  "explicit_frontend_voters": 0,
+  "explicit_frontend_weight": 0,
+  "input_sha256": {
+    "dns": "57ac7d83baae8414d0dd0e60b0283330d09ba16c69928982efa510f9c72df268",
+    "origins": "a87c21a6dbd4eaa534a9326db748559c9312fc2e6b40a34aa3f9ca1c9814e2e9",
+    "asdb": "00ba179031d6eac793638c9ad1dd2ff03f71424b53a2f4dc2b6fffbed2095938",
+    "cloudflare_v4": "f02c6d83bc01ab0ae8577160e036d700c7455359bce054df884e5d7d9e4e9e7b",
+    "cloudflare_v6": "9e9d39e3e83bad00c4decafd53c63fa62029f3d95db68de937d2be28234ca0a9"
+  }
+}

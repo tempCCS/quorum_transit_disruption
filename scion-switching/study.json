@@ -1,0 +1,24 @@
+{
+  "collector": "A",
+  "weights": {"A": 30, "B": 10, "C": 40, "D": 20},
+  "threshold": 67,
+  "deadline_ms": 65,
+  "retry_ms": 75,
+  "observe_ms": 220,
+  "installed": {"B": ["b111"], "C": ["c112", "c111"], "D": ["d110"]},
+  "routes": [
+    {"id": "b111", "peer": "B", "via": "1-ff00:0:111"},
+    {"id": "c112", "peer": "C", "via": "1-ff00:0:112"},
+    {"id": "c111", "peer": "C", "via": "1-ff00:0:111"},
+    {"id": "c110", "peer": "C", "via": "1-ff00:0:110"},
+    {"id": "d110", "peer": "D", "via": "1-ff00:0:110"}
+  ],
+  "offer": {"route": "c110", "cost": 1},
+  "events": {"healthy": [], "slow112": ["c112"], "slow111": ["c111"], "both_slow": ["c112", "c111"]},
+  "extra_return_delay_ms": 95,
+  "retry_options_ms": [1, 10, 25, 75],
+  "blocks": 3,
+  "rounds": 4,
+  "calibration_rounds": 5,
+  "seed": 912771
+}

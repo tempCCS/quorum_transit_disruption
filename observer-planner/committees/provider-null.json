@@ -1,0 +1,117 @@
+{
+  "seed": 20261210,
+  "draws_per_design": 1000,
+  "asdb_sha256": "00ba179031d6eac793638c9ad1dd2ff03f71424b53a2f4dc2b6fffbed2095938",
+  "Sui": {
+    "snapshot": "20261201",
+    "sha256": "d247eb71610cef51c717bc05b5290d1715bef7b088341d65d52402f1e2bcce62",
+    "n": 39,
+    "universe": 81552,
+    "degree": {
+      "min": 1,
+      "median": 4,
+      "p90": 27
+    },
+    "observed_pair_share": 0.5411605937921727,
+    "observed_top_provider_coverage": 0.5384615384615384,
+    "hosting_universe": 8503,
+    "uniform": {
+      "pair_share": {
+        "median": 0.017543859649122806,
+        "p025": 0.004048582995951417,
+        "p975": 0.05668016194331984,
+        "draws_ge_observed": 0
+      },
+      "top_provider_coverage": {
+        "median": 0.10256410256410256,
+        "p025": 0.05128205128205128,
+        "p975": 0.20512820512820512,
+        "draws_ge_observed": 0
+      }
+    },
+    "degree_matched": {
+      "pair_share": {
+        "median": 0.24156545209176788,
+        "p025": 0.15384615384615385,
+        "p975": 0.3522267206477733,
+        "draws_ge_observed": 0
+      },
+      "top_provider_coverage": {
+        "median": 0.358974358974359,
+        "p025": 0.2564102564102564,
+        "p975": 0.46153846153846156,
+        "draws_ge_observed": 1
+      }
+    },
+    "hosting_only": {
+      "pair_share": {
+        "median": 0.020242914979757085,
+        "p025": 0.004048582995951417,
+        "p975": 0.058029689608636977,
+        "draws_ge_observed": 0
+      },
+      "top_provider_coverage": {
+        "median": 0.10256410256410256,
+        "p025": 0.05128205128205128,
+        "p975": 0.20512820512820512,
+        "draws_ge_observed": 0
+      }
+    }
+  },
+  "Solana": {
+    "snapshot": "20261101",
+    "sha256": "14c2137b8a9390c36da7dea8ec74ab93069828b58dbeb2f279688cf06c41dbf4",
+    "n": 82,
+    "universe": 81195,
+    "degree": {
+      "min": 1,
+      "median": 4.0,
+      "p90": 13
+    },
+    "observed_pair_share": 0.5103884372177055,
+    "observed_top_provider_coverage": 0.5,
+    "hosting_universe": 8509,
+    "uniform": {
+      "pair_share": {
+        "median": 0.018066847335140017,
+        "p025": 0.006925624811803674,
+        "p975": 0.04034929238181271,
+        "draws_ge_observed": 0
+      },
+      "top_provider_coverage": {
+        "median": 0.0975609756097561,
+        "p025": 0.04878048780487805,
+        "p975": 0.15853658536585366,
+        "draws_ge_observed": 0
+      }
+    },
+    "degree_matched": {
+      "pair_share": {
+        "median": 0.18518518518518517,
+        "p025": 0.13008130081300814,
+        "p975": 0.25474254742547425,
+        "draws_ge_observed": 0
+      },
+      "top_provider_coverage": {
+        "median": 0.2804878048780488,
+        "p025": 0.21951219512195122,
+        "p975": 0.36585365853658536,
+        "draws_ge_observed": 0
+      }
+    },
+    "hosting_only": {
+      "pair_share": {
+        "median": 0.022282445046672688,
+        "p025": 0.009334537789822343,
+        "p975": 0.04667268894911172,
+        "draws_ge_observed": 0
+      },
+      "top_provider_coverage": {
+        "median": 0.0975609756097561,
+        "p025": 0.06097560975609756,
+        "p975": 0.15853658536585366,
+        "draws_ge_observed": 0
+      }
+    }
+  }
+}

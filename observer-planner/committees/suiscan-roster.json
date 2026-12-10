@@ -1,0 +1,38 @@
+{
+  "source": "SuiScan mainnet validator list",
+  "url": "https://suiscan.xyz/mainnet/validators",
+  "epoch": 1336,
+  "epoch_after_last_page": 1336,
+  "retrieved_start_utc": "2026-12-09T13:59:55.032553+00:00",
+  "retrieved_end_utc": "2026-12-09T13:59:57.574827+00:00",
+  "method": "Rendered the public explorer and selected pages 1, 2 and 3 using its pagination buttons. Read each validator account from its row link and the displayed stake in SUI. Compared the set of accounts to the active validators returned by the official epoch query.",
+  "page_row_counts": [
+    50,
+    50,
+    22
+  ],
+  "displayed_total": 122,
+  "distinct_addresses": 122,
+  "visible_columns": [
+    "validator",
+    "Stake",
+    "Next Epoch Stake",
+    "Current Epoch Gas Price",
+    "Next Epoch Gas Price",
+    "Commission",
+    "APY"
+  ],
+  "same_epoch_on_chain_matches": 122,
+  "only_on_explorer": 0,
+  "only_on_chain": 0,
+  "address_set_sha256": "052092566b47bea0857bd9b027900c91a85f803efc9f9a071329f96cce21b62e",
+  "address_set_encoding": "ASCII, full 0x-prefixed lowercase addresses in lexical order, a newline after every address.",
+  "rendered_page_sha256": [
+    "8b81117325e8d074bcf05f92a0b7be9f844370b6c485e72c1cfa659dac205937",
+    "dc3c97fe1df2d36b7de58634e6cd4427a41aeda9f51b00599d8d627880f9e88d",
+    "7b7794b1af6504526756aee57befd3526f4f42a7e23c15313bef636197b3fb51"
+  ],
+  "private_roster_record_sha256": "9ad6f4cfbbb00280b98570d6bd3b4ecb0a0486959e9929bca4531b29f8459f72",
+  "on_chain_acquisition_sha256": "57ac7d83baae8414d0dd0e60b0283330d09ba16c69928982efa510f9c72df268",
+  "weight_source": "The list reports stake denominated in SUI. The planner uses protocol voting_power from the epoch record."
+}
